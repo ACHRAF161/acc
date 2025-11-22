@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hashim Décor</title>
+    <style>
+        body {
+            background: #111;
+            font-family: Arial, sans-serif;
+            color: white;
+            text-align: center;
+            padding: 40px;
+        }
+        h1 {
+            color: #d4af37;
+            margin-bottom: 40px;
+        }
+        .btn {
+            display: block;
+            margin: 15px auto;
+            width: 250px;
+            padding: 15px;
+            border-radius: 8px;
+            background: #d4af37;
+            color: #111;
+            font-size: 18px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Hashim Décor</h1>
+
+    <a class="btn" href="https://www.facebook.com/profile.php?id=61583799103807" target="_blank">
+        فيسبوك
+    </a>
+
+    <a class="btn" href="https://wa.me/213670818492" target="_blank">
+        واتساب
+    </a>
+
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&query=VQHG+QC2+Sidi+Aissa" target="_blank">
+        الموقع على خرائط Google
+    </a>
+
+</body>
+</html>
